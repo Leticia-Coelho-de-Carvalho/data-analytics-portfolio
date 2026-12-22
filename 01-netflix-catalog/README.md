@@ -15,12 +15,7 @@ Data analysis project performed using **SQL (SQLite)** in **DBeaver** on the pub
 6. **Genre & Period Filtering:** Documentaries released between 2018 and 2021.
 7. **Data Quality Audit:** Identification of records missing director information (`NULL`).
 8. **Historical Average:** Average release year across the entire catalog (rounded to a whole number).
-
-## Tools & Dataset
-* **SQL (SQLite)**
-* **DBeaver**
-* **Dataset:** [Netflix Movies and TV Shows (Kaggle)](https://kaggle.com "Dataset oficial Netflix Movies and TV Shows no Kaggle")
-
+   
 ## Key Findings
 
 1. **Catalog Overview:** There are **8,807** titles available in total across the catalog.
@@ -32,4 +27,8 @@ Data analysis project performed using **SQL (SQLite)** in **DBeaver** on the pub
 7. **Data Quality Audit:** **0** titles are stored strictly as SQL `NULL` (missing values in this CSV import are represented as empty strings `''` rather than `NULL`).
 8. **Historical Average:** The average release year of all titles in the catalog is **2014**.
 
+## Tools & Dataset
+* **SQL (SQLite)**
+* **DBeaver**
+* **Dataset:** [Netflix Movies and TV Shows (Kaggle)](https://kaggle.com "Dataset oficial Netflix Movies and TV Shows no Kaggle")
 
