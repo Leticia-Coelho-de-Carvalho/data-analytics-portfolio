@@ -3,7 +3,7 @@
 SELECT COUNT(*) AS total_titles
 FROM "netflix_titles";
 
--- 2. Catalog Split: How many titles are classified as Movies ('Movie')?
+-- 2. Catalog Split: How many titles are classified as Movies?
 
 SELECT COUNT(*) AS total_movies
 FROM "netflix_titles"
@@ -17,27 +17,27 @@ WHERE "type" = 'Movie' AND "release_year" >= 2020
 ORDER BY "release_year" DESC
 LIMIT 10;
 
--- 4. Brazilian Content Search: List all titles produced in Brazil ('Brazil'), ordered by release year.
+-- 4. Brazilian Content Search: List all titles produced in Brazil, ordered by release year.
 
 SELECT "title", "type", "release_year"
 FROM "netflix_titles"
 WHERE "country" LIKE '%Brazil%'
 ORDER BY "release_year" ASC;
 
--- 5. Content Ratings: What are all the unique age ratings ('rating') present in the catalog?
+-- 5. Content Ratings: What are all the unique age ratings present in the catalog?
 
 SELECT DISTINCT "rating"
 FROM "netflix_titles"
 ORDER BY "rating" ASC;
 
--- 6. Genre Filtering: Find all documentaries ('Documentaries' in the 'listed_in' column) released between 2018 and 2021.
+-- 6. Genre Filtering: Find all documentaries released between 2018 and 2021.
 
 SELECT "title", "release_year", "listed_in"
 FROM "netflix_titles"
 WHERE "listed_in" LIKE '%Documentaries%'
 AND "release_year" BETWEEN 2018 AND 2021;
 
--- 7. Data Quality Audit: How many titles are missing the director's name (NULL)?
+-- 7. Data Quality Audit: How many titles are missing the director's name?
 
 SELECT COUNT(*) AS missing_director
 FROM "netflix_titles"
