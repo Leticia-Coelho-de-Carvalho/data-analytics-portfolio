@@ -31,6 +31,5 @@ Data analysis project performed using **SQL (SQLite)** in **DBeaver** on the pub
 * **SQL (SQLite)**
 * **DBeaver**
 * **Dataset:** [Netflix Movies and TV Shows (Kaggle)](https://kaggle.com "Dataset oficial Netflix Movies and TV Shows no Kaggle")
-* * **Data Source:** [Kaggle - Netflix Movies and TV Shows](https://kaggle.com)
 
 
