@@ -1,8 +1,26 @@
 # SQL Studies & Data Analysis
 
-Repository dedicated to my hands-on SQL studies and exploratory data analysis projects using **DBeaver** and **SQLite**.
+Repository dedicated to my hands-on SQL studies and exploratory data analysis (EDA) projects using **SQLite** and **DBeaver**. Structured progressively alongside **Harvard's CS50's Introduction to Databases with SQL (CS50 SQL)** curriculum, featuring two applied business analyses per module.
 
-## Projects & Exercises
+---
 
-* **[`01-netflix-catalog`](./01-netflix-catalog):** Exploratory data analysis of the Netflix catalog (catalog overview, content split, country and genre filtering, null value auditing, and historical averages).
-* **[`02-supermarket-sales`](./02-supermarket-sales):** Exploratory data analysis of supermarket retail transactions (total volume, product line mapping, high-rated customer filtering, branch and payment segmentation, and top sales ranking).
+## Module 0: Querying (Single-Table Exploration)
+**SQL Concepts Applied:** `SELECT`, `WHERE`, `AND` / `OR`, `LIKE`, `BETWEEN`, `IS NULL`, `DISTINCT`, `ORDER BY`, `LIMIT`, and basic aggregations (`COUNT`, `AVG`, `MIN`, `MAX`, `ROUND`).
+
+* **[`01-netflix-catalog`](./01-netflix-catalog)** — Exploratory data analysis of the Netflix catalog, covering catalog volume, Movies vs. TV Shows split, regional and genre filtering, missing director auditing (`NULL`), and historical release averages.
+* **[`02-supermarket-sales`](./02-supermarket-sales)** — Exploratory data analysis of supermarket retail transactions, focusing on transaction volume, product line mapping, high-rated customer filtering, branch/payment segmentation, and top sales ranking.
+
+---
+
+## Module 1: Relating (Multi-Table Joins & Subqueries)
+**SQL Concepts Applied:** `INNER JOIN` (2-table and 3-table relationships), `LEFT JOIN`, `IS NULL` for unmatched records, scalar subqueries (`AVG()`), `WHERE`, `ORDER BY`, and column aliases (`AS`).
+
+* **[`03-chinook-analysis`](./03-chinook-analysis)** — Relational database exploration of the Chinook digital music store, mapping albums, artists, tracks, genres, and customer support reps, identifying top categories, benchmarking premium-priced tracks via subqueries, and auditing artists without albums.
+* `04-coming-soon` — *Second applied relational analysis currently in progress.*
+
+---
+
+## Tech Stack
+* **Database Engine:** SQLite
+* **Database Client / IDE:** DBeaver Community Edition
+* **Version Control:** Git & GitHub
