@@ -15,7 +15,7 @@ Repository dedicated to my hands-on SQL studies and exploratory data analysis (E
 ## Module 1: Relating (Multi-Table Joins & Subqueries)
 **SQL Concepts Applied:** `INNER JOIN` (2-table and 3-table relationships), `LEFT JOIN`, `IS NULL` for unmatched records, scalar subqueries (`AVG()`), `WHERE`, `ORDER BY`, and column aliases (`AS`).
 
-* **[`03-chinook-analysis`](./03-chinook-analysis/)** — Relational database exploration of the Chinook digital music store, mapping albums, artists, tracks, genres, and customer support reps, identifying top categories, benchmarking premium-priced tracks via subqueries, and auditing artists without albums.
+* **[`03-chinook-analysis`](./03-chinook-analysis%20/)**  — Relational database exploration of the Chinook digital music store, mapping albums, artists, tracks, genres, and customer support reps, identifying top categories, benchmarking premium-priced tracks via subqueries, and auditing artists without albums.
 * `04-coming-soon` — *Second applied relational analysis currently in progress.*
 
 ---
