@@ -1,5 +1,3 @@
-README musica store 
-
 # Relational Database Analysis: Chinook Music Store
 
 Relational SQL study focused on multi-table queries (`INNER JOIN`, `LEFT JOIN`) and subqueries using **SQLite** in **DBeaver** on the classic *Chinook* digital media store database.
