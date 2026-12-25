@@ -1,11 +1,15 @@
 # Exploratory Data Analysis & Data Quality Audit: Netflix Catalog
 
 
+
 <p align="justify">
 Data analysis and data governance project performed using <strong>SQL (SQLite)</strong> in <strong>DBeaver</strong> and <strong>Tableau</strong>, utilizing the public <em>Netflix Movies and TV Shows</em> dataset from Kaggle.
 </p>
 
+
+
 ## Interactive Dashboard Overview (2-Page Report)
+
 
 
  https://github.com/user-attachments/assets/193274c2-f56c-422d-88df-33898c8340ee 
@@ -14,18 +18,22 @@ Data analysis and data governance project performed using <strong>SQL (SQLite)</
 <strong>Dashboard Scope:</strong> The interactive two-page report above translates all SQL queries into visual analytics. <strong>Page 1</strong> covers the macro catalog composition (<em>Movies vs. TV Shows</em>), <em>Age Rating Distribution</em>, and <em>Release Growth Trend (2000–2021)</em>. <strong>Page 2</strong> covers <em>Data Quality Auditing</em> (missing vs. populated director records), <em>Regional & Niche KPIs</em> (Brazil titles, 2018–2021 documentaries, and historical average release year), and the <em>Top 10 Genres</em> across the catalog.
 </p>
 
----
 
+
+---
 ## 1. Business Context & Objectives
+
 
 
 <p align="justify">
 The goal of this project is to evaluate Netflix's catalog composition, release trajectory, target audience maturity, regional footprint (Brazil), top genre concentrations, and underlying database integrity using SQL queries and multi-page visual analytics to derive actionable business insights.
 </p>
 
----
 
+
+---
 ## 2. SQL Queries & Business Questions Answered
+
 
 
 <p align="justify">
@@ -46,9 +54,11 @@ View all documented queries in <a href="netflix_analysis.sql"><code>netflix_anal
 • <strong>Data Quality Audit:</strong> Verification of missing director records (<code>NULL</code> vs. empty strings <code>''</code>).
 </p>
 
----
 
+
+---
 ## 3. Key Findings
+
 
 
 ### A. Catalog Macro Trends (Dashboard Page 1)
@@ -78,9 +88,10 @@ View all documented queries in <a href="netflix_analysis.sql"><code>netflix_anal
 </p>
 
 
----
 
+---
 ## 4. Strategic Business & Governance Takeaways
+
 
 
 <p align="justify">
@@ -93,9 +104,11 @@ View all documented queries in <a href="netflix_analysis.sql"><code>netflix_anal
 • <strong>Supply Contraction & Localization:</strong> The post-2018 decline through 2021 highlights supply constraints, while Brazil's small catalog footprint (97 titles) points to room for localized content expansion to drive regional engagement.
 </p>
 
----
 
+
+---
 ## 5. Tools & Dataset
+
 
 
 <p align="justify">
