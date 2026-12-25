@@ -1,4 +1,3 @@
-<img width="800" height="451" alt="gif supermarket" src="https://github.com/user-attachments/assets/252d1130-370d-42c5-845d-86fd72543c85" />
 # Data Analytics Portfolio
 
 End-to-end Data Analytics portfolio featuring hands-on **SQL** exploratory analyses, relational database queries, and **Tableau** data visualizations. Structured progressively alongside **Harvard's CS50's Introduction to Databases with SQL (CS50 SQL)** curriculum, featuring two applied business analyses per module.
