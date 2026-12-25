@@ -11,7 +11,7 @@ End-to-end Data Analytics portfolio featuring hands-on **SQL** exploratory analy
 
   
 <p align="center">
-  <img src="COLE_AQUI_O_LINK_DO_SEU_GIF" width="600">
+  <img src="<img width="400" height="216" alt="gif netflix" src="https://github.com/user-attachments/assets/3ea3b5ce-7f11-4ed4-8405-7cc8e472462c" />" width="600">
 </p>
 
 * **[`02-supermarket-sales`](./02-supermarket-sales/)** — Exploratory data analysis of supermarket retail transactions, focusing on transaction volume, product line mapping, high-rated customer filtering, branch/payment segmentation, and top sales ranking.
