@@ -7,16 +7,16 @@ End-to-end Data Analytics portfolio featuring hands-on **SQL** exploratory analy
 ## Module 0: Querying (Single-Table Exploration)
 **SQL Concepts Applied:** `SELECT`, `WHERE`, `AND` / `OR`, `LIKE`, `BETWEEN`, `IS NULL`, `DISTINCT`, `ORDER BY`, `LIMIT`, and basic aggregations (`COUNT`, `AVG`, `MIN`, `MAX`, `ROUND`).
 
-* **[`01-netflix-catalog`](./01-netflix-catalog/)** — Exploratory data analysis of the Netflix catalog, covering catalog volume, Movies vs. TV Shows split, regional and genre filtering, missing director auditing (`NULL`), and historical release averages.
-  
+* **[01-netflix-catalog](./01-netflix-catalog)** — Exploratory data analysis of the Netflix catalog, covering catalog volume, Movies vs. TV Shows split, regional and genre filtering, missing director auditing (`NULL`), and historical release averages.
+
 <p align="center">
- <img width="400" height="216" alt="gif netflix" src="https://github.com/user-attachments/assets/3ea3b5ce-7f11-4ed4-8405-7cc8e472462c" />
+  <img src="COLE_AQUI_O_LINK_DO_GIF_NETFLIX" width="600" alt="Netflix Dashboard Preview">
 </p>
 
-* **[`02-supermarket-sales`](./02-supermarket-sales/)** — Exploratory data analysis of supermarket retail transactions, focusing on transaction volume, product line mapping, high-rated customer filtering, branch/payment segmentation, and top sales ranking.
+* **[02-supermarket-sales](./02-supermarket-sales)** — Exploratory data analysis of supermarket retail transactions, focusing on transaction volume, product line mapping, high-rated customer filtering, branch/payment segmentation, and top sales ranking.
 
 <p align="center">
-<img width="800" height="451" alt="gif supermarket" src="https://github.com/user-attachments/assets/74c8c808-2617-4592-8910-69d090aee9bc" />
+  <img src="COLE_AQUI_O_LINK_DO_GIF_SUPERMARKET" width="600" alt="Supermarket Sales Dashboard Preview">
 </p>
 
 ---
