@@ -1,3 +1,4 @@
+<img width="800" height="451" alt="gif supermarket" src="https://github.com/user-attachments/assets/252d1130-370d-42c5-845d-86fd72543c85" />
 # Data Analytics Portfolio
 
 End-to-end Data Analytics portfolio featuring hands-on **SQL** exploratory analyses, relational database queries, and **Tableau** data visualizations. Structured progressively alongside **Harvard's CS50's Introduction to Databases with SQL (CS50 SQL)** curriculum, featuring two applied business analyses per module.
@@ -14,6 +15,10 @@ End-to-end Data Analytics portfolio featuring hands-on **SQL** exploratory analy
 </p>
 
 * **[`02-supermarket-sales`](./02-supermarket-sales/)** — Exploratory data analysis of supermarket retail transactions, focusing on transaction volume, product line mapping, high-rated customer filtering, branch/payment segmentation, and top sales ranking.
+
+<p align="center">
+<img width="800" height="451" alt="gif supermarket" src="https://github.com/user-attachments/assets/74c8c808-2617-4592-8910-69d090aee9bc" />
+</p>
 
 ---
 
