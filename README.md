@@ -7,10 +7,13 @@ End-to-end Data Analytics portfolio featuring hands-on **SQL** exploratory analy
 ## Module 0: Querying (Single-Table Exploration)
 **SQL Concepts Applied:** `SELECT`, `WHERE`, `AND` / `OR`, `LIKE`, `BETWEEN`, `IS NULL`, `DISTINCT`, `ORDER BY`, `LIMIT`, and basic aggregations (`COUNT`, `AVG`, `MIN`, `MAX`, `ROUND`).
 
-* **[`01-netflix-catalog`](./01-netflix-catalog/)** — Exploratory data analysis of the Netflix catalog, covering catalog volume, Movies vs. TV Shows split, regional and genre filtering, missing director auditing (`NULL`), and historical release averages.  
-  <p align="center">
-  <img src="01-netflix-catalog/media/netflix-dashboard-demo.gif" alt="Netflix Dashboard Demo" width="600">
+* **[`01-netflix-catalog`](./01-netflix-catalog/)** — Exploratory data analysis of the Netflix catalog, covering catalog volume, Movies vs. TV Shows split, regional and genre filtering, missing director auditing (`NULL`), and historical release averages.
+
+  
+<p align="center">
+  <img src="COLE_AQUI_O_LINK_DO_SEU_GIF" width="600">
 </p>
+
 * **[`02-supermarket-sales`](./02-supermarket-sales/)** — Exploratory data analysis of supermarket retail transactions, focusing on transaction volume, product line mapping, high-rated customer filtering, branch/payment segmentation, and top sales ranking.
 
 ---
