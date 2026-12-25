@@ -8,10 +8,9 @@ End-to-end Data Analytics portfolio featuring hands-on **SQL** exploratory analy
 **SQL Concepts Applied:** `SELECT`, `WHERE`, `AND` / `OR`, `LIKE`, `BETWEEN`, `IS NULL`, `DISTINCT`, `ORDER BY`, `LIMIT`, and basic aggregations (`COUNT`, `AVG`, `MIN`, `MAX`, `ROUND`).
 
 * **[`01-netflix-catalog`](./01-netflix-catalog/)** — Exploratory data analysis of the Netflix catalog, covering catalog volume, Movies vs. TV Shows split, regional and genre filtering, missing director auditing (`NULL`), and historical release averages.
-
   
 <p align="center">
-  <img src="<img width="400" height="216" alt="gif netflix" src="https://github.com/user-attachments/assets/3ea3b5ce-7f11-4ed4-8405-7cc8e472462c" />" width="600">
+ <img width="400" height="216" alt="gif netflix" src="https://github.com/user-attachments/assets/3ea3b5ce-7f11-4ed4-8405-7cc8e472462c" />
 </p>
 
 * **[`02-supermarket-sales`](./02-supermarket-sales/)** — Exploratory data analysis of supermarket retail transactions, focusing on transaction volume, product line mapping, high-rated customer filtering, branch/payment segmentation, and top sales ranking.
