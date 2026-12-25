@@ -1,22 +1,17 @@
-
 # Exploratory Data Analysis & Segment Audit: Supermarket Sales
 
 <p align="justify">
 Data analysis and commercial segment audit project performed using <strong>SQL (SQLite)</strong> in <strong>DBeaver</strong> and <strong>Tableau Public</strong>, utilizing the public <em>Supermarket Sales</em> dataset from Kaggle.
 </p>
 
-
 ## Interactive Dashboard Overview (2-Page Report)
 
-
-https://github.com/user-attachments/assets/b1681ad5-75ea-48a5-b871-9182116ae4f7
-
+https://github.com/user-attachments/assets/949977a8-b192-4cee-ab11-d81ebd5265b1
 
 <p align="justify">
-<strong>Live Interactive Dashboard:</strong> <a href="[(https://public.tableau.com/shared/5Y8CNRHYN?:display_count=n&:origin=viz_share_link)]">Explore the 2-Page Report on Tableau Public</a><br><br>
+<strong>Live Interactive Dashboard:</strong> <a href="https://public.tableau.com/shared/5Y8CNRHYN?:display_count=n&:origin=viz_share_link">Explore the 2-Page Report on Tableau Public</a><br><br>
 <strong>Dashboard Scope:</strong> The interactive two-page report above translates all SQL queries into visual analytics. <strong>Page 1</strong> covers the macro operational overview (<em>Total Transactions</em>, <em>Average Customer Rating</em>, and <em>Member Sales in Yangon</em>), <em>Sales Performance by Product Line</em>, and <em>Customer Segmentation by City (Member vs. Normal)</em>. <strong>Page 2</strong> covers <em>High-Value & Segment Auditing</em> (<em>High-Rated Purchases >= 9.5</em>, <em>Bulk E-wallet Orders > 8 Items</em>, and <em>Mid-Range Electronics $50–$80</em>), alongside the <em>Top 10 Highest Single Sales (Invoice ID)</em> and <em>Payment Method Share in Bulk Orders</em>.
 </p>
-
 
 ---
 ## 1. Business Context & Objectives
@@ -29,7 +24,7 @@ The goal of this project is to evaluate supermarket retail performance, product 
 ## 2. SQL Queries & Business Questions Answered
 
 <p align="justify">
-View all documented queries in <a href="sql/supermarket_sales_analysis.sql"><code>supermarket_sales_analysis.sql</code></a>:
+View all documented queries in <a href="supermarket_sales_analysis.sql"><code>supermarket_sales_analysis.sql</code></a>:
 </p>
 
 <p align="justify">
@@ -48,12 +43,8 @@ View all documented queries in <a href="sql/supermarket_sales_analysis.sql"><cod
 • <strong>Top Single-Invoice Ranking:</strong> Extraction of the Top 10 highest single-receipt sales ordered by total invoice amount.
 </p>
 
-
-
 ---
 ## 3. Key Findings
-
-
 
 ### A. Executive Overview & Customer Segmentation (Dashboard Page 1)
 
@@ -65,11 +56,7 @@ View all documented queries in <a href="sql/supermarket_sales_analysis.sql"><cod
 • <strong>Loyalty Program Dominance Across Cities:</strong> Registered <em>Member</em> shoppers outperform <em>Normal</em> walk-in customers in every branch, recording <strong>190 transactions in Yangon</strong>, <strong>194 in Naypyitaw</strong>, and <strong>181 in Mandalay</strong>. Interactive cross-filtering confirms that loyalty members drive the majority of transaction volume across the top-performing product lines.
 </p>
 
-
-
 ### B. High-Value Audit & Purchasing Behavior (Dashboard Page 2 & SQL)
-
-
 
 <p align="justify">
 • <strong>Peak Satisfaction Transactions:</strong> A total of <strong>93 transactions</strong> achieved top customer satisfaction scores of <strong>9.5 or higher</strong>, establishing an operational benchmark for high-performing checkout experiences.<br>
@@ -82,8 +69,6 @@ View all documented queries in <a href="sql/supermarket_sales_analysis.sql"><cod
 </p>
 
 ---
-
-
 ## 4. Strategic Business & Governance Takeaways
 
 <p align="justify">
@@ -97,8 +82,6 @@ View all documented queries in <a href="sql/supermarket_sales_analysis.sql"><cod
 </p>
 
 ---
-
-
 ## 5. Tools & Dataset
 
 <p align="justify">
