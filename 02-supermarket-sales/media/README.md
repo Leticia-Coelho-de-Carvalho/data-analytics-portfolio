@@ -1,5 +1,4 @@
 
-https://github.com/user-attachments/assets/6067343a-8cf8-4131-acb3-839010e6edf2
 # Exploratory Data Analysis & Segment Audit: Supermarket Sales
 
 <p align="justify">
