@@ -76,7 +76,7 @@ View all documented queries in <a href="supermarket_sales_analysis.sql"><code>su
 
 • <strong>Targeted E-wallet Incentives for Large Baskets:</strong> With 68 bulk orders (> 8 items) already utilizing E-wallet payments, launching progressive digital wallet cashback tiers on 9+ item baskets can accelerate checkout speed and increase average order value.<br>
 
-• <strong>Loyalty Program Expansion in Mandalay:</strong> While Naypyitaw (194) and Yangon (190) lead in member transactions, Mandalay (181) trails slightly—creating an opportunity to deploy targeted point-of-sale membership sign-up incentives to convert walk-in shoppers.<br>
+• <strong>Loyalty Program Expansion in Mandalay:</strong> While Naypyitaw (194) and Yangon (190) lead in member transactions, Mandalay (181) trails slightly, creating an opportunity to deploy targeted point-of-sale membership sign-up incentives to convert walk-in shoppers.<br>
 
 • <strong>Bundling Strategy for Mid-Range Electronics:</strong> Capitalizing on the 54 mid-ticket transactions ($50–$80) in <em>Electronic accessories</em> through accessory cross-sell bundles can replicate the 10-unit basket dynamics seen in the Top 10 highest-value invoices.
 </p>
