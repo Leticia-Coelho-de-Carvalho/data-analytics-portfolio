@@ -73,10 +73,8 @@ Data analysis and data governance project performed using <strong>SQL (SQLite)</
 
 ## Interactive Dashboard Overview (2-Page Report)
 
-<p align="center">
-  https://github.com/user-attachments/assets/193274c2-f56c-422d-88df-33898c8340ee
-</p>
-
+ https://github.com/user-attachments/assets/193274c2-f56c-422d-88df-33898c8340ee 
+ 
 <p align="justify">
 <strong>Dashboard Scope:</strong> The interactive two-page report above translates all SQL queries into visual analytics. <strong>Page 1</strong> covers the macro catalog composition (<em>Movies vs. TV Shows</em>), <em>Age Rating Distribution</em>, and <em>Release Growth Trend (2000–2021)</em>. <strong>Page 2</strong> covers <em>Data Quality Auditing</em> (missing vs. populated director records), <em>Regional & Niche KPIs</em> (Brazil titles, 2018–2021 documentaries, and historical average release year), and the <em>Top 10 Genres</em> across the catalog.
 </p>
