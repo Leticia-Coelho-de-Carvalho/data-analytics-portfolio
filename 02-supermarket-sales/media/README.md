@@ -13,7 +13,7 @@ https://github.com/user-attachments/assets/b1681ad5-75ea-48a5-b871-9182116ae4f7
 
 
 <p align="justify">
-<strong>Live Interactive Dashboard:</strong> <a href="[[(https://public.tableau.com/shared/5Y8CNRHYN?:display_count=n&:origin=viz_share_link)]">Explore the 2-Page Report on Tableau Public</a><br><br>
+<strong>Live Interactive Dashboard:</strong> <a href="[(https://public.tableau.com/shared/5Y8CNRHYN?:display_count=n&:origin=viz_share_link)]">Explore the 2-Page Report on Tableau Public</a><br><br>
 <strong>Dashboard Scope:</strong> The interactive two-page report above translates all SQL queries into visual analytics. <strong>Page 1</strong> covers the macro operational overview (<em>Total Transactions</em>, <em>Average Customer Rating</em>, and <em>Member Sales in Yangon</em>), <em>Sales Performance by Product Line</em>, and <em>Customer Segmentation by City (Member vs. Normal)</em>. <strong>Page 2</strong> covers <em>High-Value & Segment Auditing</em> (<em>High-Rated Purchases >= 9.5</em>, <em>Bulk E-wallet Orders > 8 Items</em>, and <em>Mid-Range Electronics $50–$80</em>), alongside the <em>Top 10 Highest Single Sales (Invoice ID)</em> and <em>Payment Method Share in Bulk Orders</em>.
 </p>
 
