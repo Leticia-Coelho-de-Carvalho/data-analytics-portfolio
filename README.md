@@ -9,7 +9,9 @@ End-to-end Data Analytics portfolio featuring hands-on **SQL** exploratory analy
 
 * **[`01-netflix-catalog`](./01-netflix-catalog/)** — Exploratory data analysis of the Netflix catalog, covering catalog volume, Movies vs. TV Shows split, regional and genre filtering, missing director auditing (`NULL`), and historical release averages.
   
-<img width="400" height="216" alt="gif netflix" src="https://github.com/user-attachments/assets/1f24dbb9-70f2-44fa-aadd-7191b011a1cb" />
+  <p align="center">
+  <img src="01-netflix-catalog/media/netflix-dashboard-demo.gif" alt="Netflix Dashboard Demo" width="600">
+</p>
 
 * **[`02-supermarket-sales`](./02-supermarket-sales/)** — Exploratory data analysis of supermarket retail transactions, focusing on transaction volume, product line mapping, high-rated customer filtering, branch/payment segmentation, and top sales ranking.
 
