@@ -50,6 +50,7 @@ View all documented queries in <a href="netflix_analysis.sql"><code>netflix_anal
 
 ## 3. Key Findings
 
+
 ### A. Catalog Macro Trends (Dashboard Page 1)
 
 
@@ -60,6 +61,7 @@ View all documented queries in <a href="netflix_analysis.sql"><code>netflix_anal
 
 • <strong>Growth Surge & Contraction (2000–2021):</strong> Title releases grew rapidly starting in <strong>2014</strong>, reached a peak in <strong>2018 (1,147 titles)</strong>, and declined steadily through <strong>2021 (592 titles)</strong>. Interactive filtering confirms that <strong>this exact trajectory (post-2014 surge followed by a drop through 2021) also holds true within the highest-volume age ratings (<code>TV-MA</code> and <code>TV-14</code>)</strong>, showing they are the main drivers of the catalog's overall curve.
 </p>
+
 
 
 ### B. Data Quality, Regional & Genre Deep-Dive (Dashboard Page 2 & SQL)
@@ -74,6 +76,7 @@ View all documented queries in <a href="netflix_analysis.sql"><code>netflix_anal
 
 • <strong>Latest Releases (2020+):</strong> Top recent movies in the dataset peaked in <strong>2021</strong>, including titles such as <em>My Little Pony: A New Generation</em>, <em>The Starling</em>, and <em>Je Suis Karl</em>.
 </p>
+
 
 ---
 
